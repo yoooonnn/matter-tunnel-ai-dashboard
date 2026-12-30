@@ -10,6 +10,13 @@
 - "Get three transactions from [공개키]"처럼 문장으로 물으면 결과를 보여주는 것이 목표
 - 이 도메인의 학습 데이터가 없어 직접 만들어야 했음
 
+## 구동 화면
+
+<img width="3360" height="1850" alt="image" src="https://github.com/user-attachments/assets/f40bea98-ca37-475e-aa37-81f8d0e7a45d" />
+
+🎥 [팀 시연 영상](https://youtu.be/oe0lZCAcnCs)
+
+
 ## 처리 흐름
 
 ```mermaid
@@ -84,4 +91,4 @@ npm start
 
 | 김동욱 | 박기람 | 정서윤 | 신지수 |
 | :---: | :---: | :---: | :---: |
-| [dongwook1214](https://github.com/dongwook1214) | [7lram](https://github.com/7lram) | [yoooonnn](https://github.com/yoooonnn) | SE |
+| [dongwook1214](https://github.com/dongwook1214) | [7lram](https://github.com/7lram) | [yoooonnn](https://github.com/yoooonnn) | [jisusin](https://github.com/jisusin) |
